@@ -1,0 +1,28 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Go build artifacts
+backend
+*.exe
+*.out
+vendor/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Keys & certs
+*.pem
+*.key
+*.p12
+certificates/
