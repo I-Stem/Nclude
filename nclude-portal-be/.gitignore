@@ -1,0 +1,20 @@
+/node_modules
+
+# Environment files
+.env
+.env.*
+!.env.example
+.envrc
+
+application.log
+/downloads
+
+dist/
+
+.DS_Store
+
+# Keys & certs
+*.pem
+*.key
+*.p12
+certificates/
