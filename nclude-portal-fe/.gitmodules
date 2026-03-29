@@ -1,0 +1,6 @@
+# [submodule "components/daisy-library-player"]
+# 	path = components/daisy-library-player
+# 	url = https://github.com/I-Stem/daisy_library_player.git
+# [submodule "src/components/daisy-library-player"]
+# 	path = src/components/daisy-library-player
+# 	url = https://github.com/I-Stem/daisy_library_player.git

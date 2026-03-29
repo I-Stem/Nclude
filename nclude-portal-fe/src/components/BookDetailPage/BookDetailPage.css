@@ -1,0 +1,185 @@
+.book-title{
+font-family: var(--Header236px);
+font-size: 36px;
+font-weight: 600;
+line-height: 44px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+}
+.p-tag {
+font-family: var(--Header424px);
+font-size: 24px;
+font-weight: 600;
+line-height: 30px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: rgba(120, 116, 134, 1);
+}
+.book-page-author{
+    color: rgba(120, 116, 134, 1);
+    font-size: 24px;
+}
+.book-page-category{
+    color: rgba(120, 116, 134, 1);
+    font-size: 24px;
+}
+.book-page-language{
+    color: rgba(120, 116, 134, 1);
+    font-size: 24px;
+}
+.audio-options-container{
+    width: 100vw;
+    background-color: rgb(222, 222, 223);
+    padding: 15px 30px;
+    border: 1px solid rgba(120, 116, 134, 0.285);
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+}
+.container button{
+    background-color: #5030E5;
+    border: none;
+}
+.audio-control-btn{
+    background: none;
+    background-color: rgb(222, 222, 223) !important;
+    color: black;
+}
+.audio-control-btn:hover{
+    background: none;
+    background-color: rgb(222, 222, 223) !important;
+    color: black;
+    border: 1px solid black;
+}
+
+.floating-buttons {
+    position: fixed;
+    top: 50%;
+    left: 275px;
+    right: 20px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 1000;
+    pointer-events: none; /* Prevent blocking other interactions */
+  }
+  
+  .floating-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    pointer-events: auto;
+    background-color: white;
+    border-radius: 100%;
+  }
+
+  .theme-applied .floating-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    pointer-events: auto;
+    background-color: var(--text-color) !important;
+    border-radius: 100%;
+  }
+  
+  
+  .floating-btn img {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.2s ease-in-out;
+  }
+  
+  .floating-btn:hover img {
+    transform: scale(1.1);
+  }
+@media (max-width: 768px) {
+    .book-title{
+        font-size: 4rem;
+    }
+    .book-page-author{
+        font-size: 3rem;
+        margin-bottom: 2rem;
+    }
+    .book-page-category{
+        font-size: 3rem;
+        margin-bottom: 2rem;
+    }
+    .book-page-language{
+        font-size: 3rem;
+        margin-bottom: 2rem;
+    }
+    .p-tag{
+        font-size: 3rem;
+    }
+    p{
+        font-size: 2rem;
+    }
+    table{
+        font-size: 2rem;
+    }
+
+    .floating-buttons {
+        position: fixed;
+        top: 50%;
+        left: 10px;
+        right: 10px;
+        display: flex;
+        justify-content: space-between;
+        z-index: 1000;
+      }
+
+}
+
+.custom-table {
+    background-color: var(--bg-color) !important;
+    color: var(--text-color) !important;
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.custom-table th {
+    background-color: var(--text-color) !important;
+    color: var(--bg-color) !important;
+    padding: 12px;
+    text-align: left;
+    font-size: 1rem;
+}
+
+.custom-table tbody tr {
+    transition: background 0.3s ease-in-out;
+}
+.theme-applied .back-button{
+    color: var(--text-color) !important;
+}
+
+.custom-table tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.custom-table td {
+    padding: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.custom-table button {
+    background-color: var(--text-color);
+    border: none;
+    color: var(--bg-color) !important;
+    padding: 8px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.custom-table button:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
